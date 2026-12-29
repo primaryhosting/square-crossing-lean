@@ -46,4 +46,4 @@ lake exe cache get
 lake build
 ```
 
-The checked-in toolchain selects Lean 4.36.0. The manifest pins Mathlib to `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`. The proof file ends with an axiom report for each of the five statements.
+The checked-in toolchain selects Lean 4.36.0. The manifest pins Mathlib to `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`. The [build record](docs/verification.md) includes the axiom reports for all five theorems and both upstream file hashes.
